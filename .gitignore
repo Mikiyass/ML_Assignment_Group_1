@@ -3,4 +3,4 @@ __pycache__/
 *.pyc
 .DS_Store
 *.egg-info/
-.ipynb_checkpoints/
+.ipynb_checkpoints/models/random_forest.pkl
