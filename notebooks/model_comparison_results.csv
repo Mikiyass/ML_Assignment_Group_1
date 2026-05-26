@@ -1,0 +1,3 @@
+Model,MAE (ETB),RMSE (ETB),R²,Mean Bias (ETB),% within ±200 ETB,% within ±500 ETB
+Linear Regression,259.8,699.86,0.9674,1.07,76.6,89.2
+Random Forest,218.35,671.11,0.9701,-7.48,77.8,89.5
